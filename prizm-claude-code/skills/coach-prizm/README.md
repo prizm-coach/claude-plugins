@@ -76,4 +76,4 @@ qu'il s'apprête à faire et attend ton accord.
 - **Tout est refusé, partout.** Ton accès a expiré. Retourne dans l'Espace Prizm pour le
   renouveler.
 
-Un guide illustré, pas à pas, est en préparation dans l'Espace de `assistant.prizm-coach.com`.
+Un guide illustré, pas à pas, est en préparation dans l'Espace de `prizm-coach.com` (`https://prizm-coach.com/account`).

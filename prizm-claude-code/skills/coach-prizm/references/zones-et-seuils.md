@@ -24,5 +24,5 @@ repos ? »
 - Mélanger les zones d'aujourd'hui avec celles d'un jour passé.
 
 ## Quand ça manque
-Une borne absente est absente : dis-le, ne l'estime pas. Sur ChatGPT standard :
+Une borne absente est absente : dis-le, ne l'estime pas. Si seuls `search` et `fetch` sont visibles :
 fetch `training-zones`.

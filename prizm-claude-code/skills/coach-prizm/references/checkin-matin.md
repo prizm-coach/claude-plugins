@@ -28,5 +28,5 @@ bon » · « Fatigue 6, moral 8 » · « Check-in ».
 - Déduire une fraîcheur ou une consigne du check-in lui-même.
 
 ## Quand ça manque
-Sur ChatGPT standard, aucune écriture n'est possible : dis-le et renvoie vers
+Si seuls `search` et `fetch` sont visibles, aucune écriture n'est possible : dis-le et renvoie vers
 l'application Prizm ou vers Claude.

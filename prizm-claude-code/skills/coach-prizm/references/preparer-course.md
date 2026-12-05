@@ -19,5 +19,5 @@ allures viser dimanche ? » · « Je suis prêt pour mon objectif ? »
 
 ## Quand ça manque
 Pas de plan de course : dis-le, et propose à l'athlète de créer la course dans Prizm.
-Sur ChatGPT standard : fetch `race-plan`, fetch `season-overview`, fetch `training-zones`,
+Si seuls `search` et `fetch` sont visibles : fetch `race-plan`, fetch `season-overview`, fetch `training-zones`,
 fetch `athlete-state`.

@@ -37,7 +37,7 @@ dans quelles zones dimanche ? » · « Quelle était ma forme avant ma sortie de
 Séance introuvable ce jour-là : dis-le. Ne rends pas la plus récente à la place.
 Les bornes de ce jour-là ne sont servies sur aucune des deux surfaces : dis qu'elles ne
 sont pas disponibles, et ne les remplace pas par celles d'aujourd'hui.
-Sur ChatGPT standard : fetch `recent-activities` pour trouver la sortie, puis
+Si seuls `search` et `fetch` sont visibles : fetch `recent-activities` pour trouver la sortie, puis
 fetch `activity-detail` (sans suffixe, la plus récente ; avec l'identifiant, celle-là).
 Le contexte de séance n'a AUCUNE fiche sur cette surface : ni les bornes ni le temps par
 zone de ce jour-là n'y sont atteignables, et le détail de sortie ne rend pas le temps par

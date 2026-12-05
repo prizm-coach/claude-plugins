@@ -31,5 +31,5 @@ j'ai crevé au km 30 » · « Genou gauche sensible sur la fin ».
   donnée à consigner, rien d'autre.
 
 ## Quand ça manque
-Sur ChatGPT standard, aucune écriture n'est possible : dis-le et renvoie vers
+Si seuls `search` et `fetch` sont visibles, aucune écriture n'est possible : dis-le et renvoie vers
 l'application Prizm ou vers Claude.
