@@ -8,7 +8,7 @@
     "url": "https://prizm-coach.com/"
   },
   "homepage": "https://prizm-coach.com/",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://assistant.prizm-coach.com/espace.html",
   "privacyPolicyUrl": "https://prizm-coach.com/privacy.html#mcp-assistant-connector",
   "termsOfServiceUrl": "https://prizm-coach.com/terms.html",

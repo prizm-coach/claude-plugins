@@ -1,5 +1,5 @@
 {
-  "name": "prizm-plugins",
+  "name": "prizm-coach-plugins",
   "description": "Plugins Prizm pour Claude Code : le connecteur Prizm et le coach d'endurance.",
   "owner": {
     "name": "Prizm-Coach",

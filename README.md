@@ -27,14 +27,14 @@ actions (par exemple noter une séance), toujours après relecture avec toi.
 
 ```text
 /plugin marketplace add prizm-coach/claude-plugins
-/plugin install prizm-coach@prizm-plugins
+/plugin install prizm-coach@prizm-coach-plugins
 ```
 
 Ou en ligne de commande :
 
 ```bash
 claude plugin marketplace add prizm-coach/claude-plugins
-claude plugin install prizm-coach@prizm-plugins
+claude plugin install prizm-coach@prizm-coach-plugins
 ```
 
 `prizm-coach/claude-plugins` est `propriétaire/nom-du-dépôt` sur GitHub, ou une URL Git.
