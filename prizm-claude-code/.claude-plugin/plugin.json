@@ -12,5 +12,17 @@
   "documentationUrl": "https://assistant.prizm-coach.com/espace.html",
   "privacyPolicyUrl": "https://prizm-coach.com/privacy.html#mcp-assistant-connector",
   "termsOfServiceUrl": "https://prizm-coach.com/terms.html",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/prizm-coach/claude-plugins",
+  "supportUrl": "https://prizm-coach.com/aide",
+  "keywords": [
+    "endurance",
+    "triathlon",
+    "running",
+    "cycling",
+    "swimming",
+    "training",
+    "coach",
+    "sport"
+  ]
 }
