@@ -1,23 +1,10 @@
-# Préparer une course
+# Prepare for a race
 
-## Quand
-« Prépare-moi pour Vieux-Boucau » · « Ma course dans trois semaines » · « Quelles
-allures viser dimanche ? » · « Je suis prêt pour mon objectif ? »
+Use for “Get me ready for Vieux-Boucau”, “My race is in three weeks”, “What pace should I aim for on Sunday?” or “Am I ready for my goal?”
 
-## Ordre des appels
-1. `get_race_plan` pour la course, sa date et son état de préparation.
-2. `get_season_overview` pour situer la course dans la saison.
-3. `get_training_zones` pour situer l'effort dans ses repères, cités tels quels ;
-   l'allure ou la puissance de course elle-même ne vient que de `get_race_plan`, s'il la
-   rend.
-4. `get_athlete_state` pour la fraîcheur actuelle.
+1. Read `get_race_plan` for the race, its date and preparation status.
+2. Use `get_season_overview` to place the race in the season.
+3. Use `get_training_zones` to contextualize the effort and quote the supplied benchmarks exactly. Only `get_race_plan` can supply race pace or power, if available.
+4. Use `get_athlete_state` for current freshness.
 
-## Interdits
-- Donner une allure de course que ces outils n'ont pas rendue : une allure inventée à la
-  place d'une allure manquante est le pire des services avant un départ.
-- Convertir une zone en allure de course par un calcul.
-
-## Quand ça manque
-Pas de plan de course : dis-le, et propose à l'athlète de créer la course dans Prizm.
-Si seuls `search` et `fetch` sont visibles : fetch `race-plan`, fetch `season-overview`, fetch `training-zones`,
-fetch `athlete-state`.
+Never invent a missing race pace or calculate it from a zone. If no race plan exists, say so and suggest creating the race in Prizm. If only `search` and `fetch` are visible, fetch `race-plan`, `season-overview`, `training-zones` and `athlete-state`.

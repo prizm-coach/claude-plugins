@@ -1,6 +1,6 @@
 {
   "name": "prizm-coach-plugins",
-  "description": "Plugins Prizm pour Claude Code : le connecteur Prizm et le coach d'endurance.",
+  "description": "Prizm plugins for Claude Code, including the Prizm connector and endurance coach.",
   "owner": {
     "name": "Prizm-Coach",
     "url": "https://prizm-coach.com/"
@@ -9,7 +9,7 @@
     {
       "name": "prizm-coach",
       "source": "./prizm-claude-code",
-      "description": "Connecteur Prizm (forme, zones, plan, séances, saison, courses) et skill coach-prizm.",
+      "description": "Prizm connector and the Coach Prizm skill for readiness, zones, training plans, workouts, season and races.",
       "category": "sports"
     }
   ]

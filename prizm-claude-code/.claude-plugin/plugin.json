@@ -1,8 +1,8 @@
 {
   "name": "prizm-coach",
   "displayName": "Prizm-Coach",
-  "version": "0.3.0",
-  "description": "Les données d'entraînement d'endurance d'un athlète Prizm : forme du jour, zones et seuils, plan de la semaine, séances réalisées, saison et courses. L'accès est personnel, limité au compte de l'athlète, et coupé quand il le décide.",
+  "version": "0.3.1",
+  "description": "Connect to your Prizm endurance training data, including today's readiness, zones and thresholds, your weekly plan, completed workouts, season and races. Access is limited to your own account, and you can revoke it at any time.",
   "author": {
     "name": "Prizm-Coach",
     "url": "https://prizm-coach.com/"

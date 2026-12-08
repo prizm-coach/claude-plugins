@@ -1,33 +1,11 @@
-# Faire le point sur la semaine
+# Weekly check or review
 
-## Quand
-Le point : « Fais-moi le point sur ma semaine » · « Où j'en suis cette semaine ? » ·
-« À quoi ressemble ma semaine ? »
+“How’s my week going?” or “What does my week look like?” asks for a weekly check. “Review my week” or “Did I follow my plan?” asks for a retrospective.
 
-Le débrief : « Débriefe ma semaine » · « Est-ce que j'ai bien suivi mon plan ? »
+Apply the interface preference in `SKILL.md` to both. Call the available App that covers the relevant facts and time range directly, even without an explicit request for a view. It returns its own facts. A text read alone does not complete this workflow. Add a brief interpretation without copying the view. Explain if the view is unavailable. Honor an explicit request for text or a custom creation.
 
-La priorité aux interfaces de `SKILL.md` s’applique aussi au point et au débrief,
-sans demande explicite d’affichage. Choisis directement l’App disponible qui couvre
-les informations à présenter, selon sa fonction et sa période : elle rend ses propres
-faits. Une lecture en texte seul ne termine pas ce parcours. Garde une analyse courte sans recopier la vue.
-Si la vue manque, annonce la limite sans recréer silencieusement son équivalent ;
-respecte le texte ou la création personnalisée explicitement demandés.
+1. For a weekly check, call `get_week_context` once. It returns planned versus completed training and open coaching proposals. For a workout-by-workout retrospective, call `get_week_report`.
+2. For upcoming training, use `get_training_programme` according to the account preference. Use the text version if requested (see `SKILL.md`).
+3. Use `get_athlete_state` for readiness today and what it means for upcoming workouts.
 
-## Ordre des appels
-1. Pour le point : `get_week_context`, UN seul appel — ce qui était prévu face à ce qui a
-   été fait, ET les propositions du coach encore ouvertes. N'enchaîne pas le débrief puis
-   les propositions : cet outil répond aux deux.
-   Pour le débrief : `get_week_report`, qui détaille séance par séance.
-2. Pour ce qui vient, `get_training_programme`, qui suit le réglage du compte ; si le texte
-   seul est demandé, sa version texte (voir `SKILL.md`).
-3. `get_athlete_state` pour la forme du jour, et ce qu'elle implique pour les prochaines
-   séances.
-
-## Interdits
-- Proposer ou appliquer une modification du plan sans la faire valider d'abord.
-- Recalculer une charge ou une conformité : cite ce que Prizm rend.
-
-## Quand ça manque
-Une semaine sans séance enregistrée n'est pas une semaine de repos : dis que rien n'est
-enregistré. Si seuls `search` et `fetch` sont visibles : fetch `week-context` pour le point,
-fetch `week-report` pour le débrief, fetch `planned-sessions`, fetch `athlete-state`.
+Get validation before proposing or applying a plan change. Quote load and adherence as returned. If there are no recorded workouts, say exactly that. Never infer a rest week. With only `search` and `fetch`, fetch `week-context` for the weekly check, `week-report` for the retrospective, `planned-sessions` for upcoming sessions and `athlete-state` for readiness.
