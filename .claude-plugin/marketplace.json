@@ -9,7 +9,7 @@
     {
       "name": "prizm-coach",
       "source": "./prizm-claude-code",
-      "description": "Prizm connector and the Coach Prizm skill for readiness, zones, training plans, workouts, season and races.",
+      "description": "Prizm, your endurance coach inside Claude, for running, cycling, swimming and triathlon. Understand your training: today's readiness, sleep and recovery history, zones and thresholds, weekly debrief, completed workouts compared with what was planned, season progress, level, personal bests and race preparation. Plan and adjust: see your upcoming sessions, create or modify a session and send it to your connected watch or app, move or skip a session when life gets in the way, add a race or goal, and prepare your next training cycle. Tell your coach what your watch can't measure: how you feel each morning, how a workout felt, an injury and its recovery, a session done without a watch, your equipment, nutrition and fueling plan for a race. Stay in control: every change is shown to you first and saved only after you agree, your thresholds are quoted exactly as Prizm sets them, and access is limited to your own account and can be revoked at any time.",
       "category": "sports"
     }
   ]
