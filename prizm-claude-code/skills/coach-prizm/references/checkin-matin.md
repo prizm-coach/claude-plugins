@@ -8,5 +8,3 @@ Use for “Here’s how I feel this morning”, “Six hours’ sleep, heavy leg
 4. Read `get_athlete_state` for current readiness and workout guidance. Never infer either from the check-in itself.
 
 Never save without reading back the values. “I slept badly” does not give a sleep duration or fatigue score. Ask for missing scores. Heavy legs do not imply a 4.
-
-If only `search` and `fetch` are visible, explain that this connection cannot save a check-in and direct the athlete to the Prizm app or Claude.

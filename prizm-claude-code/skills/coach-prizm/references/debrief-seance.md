@@ -9,4 +9,4 @@ Use for questions about a specific past workout, including how Tuesday’s ride 
 
 Never deduce the zone of a past kilometre, interval or workout from heart rate or pace and today’s benchmarks. Report time in zone, never a reconstructed zone bound. If time in zone is missing, simply say Prizm has no zone breakdown for that workout.
 
-If no workout is found on that day, say so without substituting the latest one. Historical bounds are unavailable on either connection. If only `search` and `fetch` are visible, fetch `recent-activities` to identify the workout, then fetch `activity-detail` (without a suffix for the most recent, with its ID for a specific workout). Session context has no resource on this connection. Neither historical bounds nor time in zone is available here, including in the activity detail. Explain that limitation if asked about past zones.
+If no workout is found on that day, say so without substituting the latest one. Historical bounds are unavailable. Explain that limitation if asked about past zones.

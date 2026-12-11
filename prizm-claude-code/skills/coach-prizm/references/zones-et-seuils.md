@@ -9,4 +9,4 @@ Never infer the zone of a past kilometre, interval or workout from its heart rat
 
 Never recalculate a bound, apply a percentage to a threshold, derive pace from maximal aerobic speed or power from FTP. If an athlete asks whether a zone corresponds to a given percentage of their maximal aerobic speed, quote only the supplied bound. Never endorse the proposed percentage.
 
-If a bound is missing, say so without estimating it. With only `search` and `fetch`, fetch `training-zones`.
+If a bound is missing, say so without estimating it.

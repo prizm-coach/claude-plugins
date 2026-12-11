@@ -8,4 +8,4 @@ Apply the interface preference in `SKILL.md` to both. Call the available App tha
 2. For upcoming training, use `get_training_programme` according to the account preference. Use the text version if requested (see `SKILL.md`).
 3. Use `get_athlete_state` for readiness today and what it means for upcoming workouts.
 
-Get validation before proposing or applying a plan change. Quote load and adherence as returned. If there are no recorded workouts, say exactly that. Never infer a rest week. With only `search` and `fetch`, fetch `week-context` for the weekly check, `week-report` for the retrospective, `planned-sessions` for upcoming sessions and `athlete-state` for readiness.
+Get validation before proposing or applying a plan change. Quote load and adherence as returned. If there are no recorded workouts, say exactly that. Never infer a rest week.
