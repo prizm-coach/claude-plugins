@@ -1,8 +1,7 @@
 # Tool routing for common athlete requests
 
-This is the English edition of the routing guide generated from the Prizm catalogue
-by `scripts/build_coach_prizm_skill.py --ecrire`. Keep it aligned with the live
-catalogue and regenerate the source guide when the catalogue changes.
+This is the English edition of the routing guide generated from the Prizm catalogue.
+Keep it aligned with the live catalogue.
 
 Find the example closest to the athlete's request and call the relevant tool from
 the full catalogue if it is visible. If only search and fetch are visible, use

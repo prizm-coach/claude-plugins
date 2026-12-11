@@ -1,7 +1,7 @@
 {
   "name": "prizm-coach",
   "displayName": "Prizm-Coach",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Connect to your Prizm endurance training data, including today's readiness, zones and thresholds, your weekly plan, completed workouts, season and races. Access is limited to your own account, and you can revoke it at any time.",
   "author": {
     "name": "Prizm-Coach",
