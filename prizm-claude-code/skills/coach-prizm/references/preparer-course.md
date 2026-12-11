@@ -7,4 +7,4 @@ Use for “Get me ready for Vieux-Boucau”, “My race is in three weeks”, �
 3. Use `get_training_zones` to contextualize the effort and quote the supplied benchmarks exactly. Only `get_race_plan` can supply race pace or power, if available.
 4. Use `get_athlete_state` for current freshness.
 
-Never invent a missing race pace or calculate it from a zone. If no race plan exists, say so and suggest creating the race in Prizm.
+Never invent a missing race pace or calculate it from a zone. If no race plan exists, say so and suggest creating the race in Prizm. If only `search` and `fetch` are visible, fetch `race-plan`, `season-overview`, `training-zones` and `athlete-state`.

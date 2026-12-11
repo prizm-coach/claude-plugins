@@ -36,15 +36,15 @@ Honor explicit text-only requests. When the athlete explicitly asks for a custom
 
 ## 3. Choosing a tool
 
-See `references/aiguillage.md` for the full routing table, including sample requests. Common cases:
+See `references/aiguillage.md` for the full routing table, including sample requests and resources for search/fetch-only connections. Common cases:
 
 - “What’s my resting heart rate?” → `get_training_zones`. Today’s readiness provides a recovery signal, not a threshold.
 - “How is my preparation going?” → `get_season_context` for the season context.
 - “How’s my week going?” → `get_week_context` for planned versus completed training and open proposals. “Review my week” → `get_week_report` for a workout-by-workout review.
-- Planned workouts → `get_training_programme`. Depending on the account preference, it returns either text or the tool and arguments for the Prizm calendar. For today, use `days_ahead=1`. For a specific day (“Thursday” or “November 3”), use that local start date in YYYY-MM-DD format, up to 89 days ahead, with `days_ahead=1`. For the week, use the default. Say when nothing is scheduled and show both workouts if there are two. If tools load on demand, load the programme tool from the active connection. Do not look in the connector directory or show a connection card. This read requires no further confirmation.
+- Planned workouts → `get_training_programme`. Depending on the account preference, it returns either text or the tool and arguments for the Prizm calendar. For today, use `days_ahead=1`. For a specific day (“Thursday” or “November 3”), use that local start date in YYYY-MM-DD format, up to 89 days ahead, with `days_ahead=1`. For the week, use the default. Say when nothing is scheduled and show both workouts if there are two. If tools load on demand, load the programme tool from the active connection. Do not search the connector directory or show a connection card. This read requires no further confirmation.
 - Planned workout details → `get_planned_session_sheet` with the `planned_occurrence_id` just returned by the calendar or report. No need to reread the plan. `render_weekly_plan_v2` is an equivalent calendar covering up to 14 days. Ask which workout the athlete means if several match.
 - For explicit text-only requests or an intermediate read (e.g. getting an ID to prepare, change or remove a workout), use `get_planned_sessions_text` without a view. For a specific day or an unavailable calendar, use `get_training_programme` with `text_only=true`. Present the result as text.
-- The programme response already includes the daily briefing (yesterday, last night, recovery, how the athlete feels and any proposal). Do not read `daily-journey` first. Give the briefing once in that day’s conversation, then answer the question. If unavailable, say so briefly. Missing activity data does not establish that the athlete did not train. For “my daily briefing” without a programme question, read `daily-journey` directly.
+- The programme response already includes the daily briefing (yesterday, last night, recovery, how the athlete feels and any proposal). Do not fetch `daily-journey` first. Give the briefing once in that day’s conversation, then answer the question. If unavailable, say so briefly. Missing activity data does not establish that the athlete did not train. For “my daily briefing” without a programme question, fetch `daily-journey` directly.
 - “My next race” → `get_race_plan`.
 - “Prepare a threshold workout for Thursday” → read the athlete’s preparation context and `get_training_zones`, compose the workout yourself, then call `preview_planned_session` to validate the format. Apply every listed correction if refused and retry, up to 3 attempts total. After the third refusal, offer `search_session_catalog`.
 - “Give me 6 × 1000 m at my 10 km pace on Tuesday” → follow the same steps. Pass an athlete-supplied target in their exact words. Never invent one.
@@ -59,7 +59,8 @@ See `references/aiguillage.md` for the full routing table, including sample requ
 ## 4. Use the tools actually available
 
 - **Native catalog (Claude or ChatGPT).** Call visible tools by name. Call an available MCP App directly for the facts it presents.
-- If the host cannot display the calendar or does not expose it, explain. Personal calendars and plan changes have their own workflows.
+- **Only `search` and `fetch` available.** Use the resource listed in the table, e.g. fetch `athlete-state`, `training-zones`, `week-report` or `race-plan`. Writes are unavailable here. Explain and direct the athlete to the Prizm app. Never infer this restriction from the name ChatGPT.
+- If the host cannot display the calendar or does not expose it, explain. On a limited connection, fetch `planned-sessions` for a text answer and identify it as text. Personal calendars and plan changes have their own workflows.
 
 ## 5. Troubleshooting
 
